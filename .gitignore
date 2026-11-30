@@ -1,0 +1,28 @@
+# Builds
+build/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Logs and runtime artifacts
+*.log
+server.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+client-python/.venv/
+
+# OS
+Thumbs.db
+.DS_Store
