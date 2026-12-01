@@ -149,6 +149,26 @@ python main.py --host 127.0.0.1 --port 5555 --nick Анна
 python main.py --console --host 127.0.0.1 --port 5555 --nick Анна
 ```
 
+### Клиент в виде .exe
+
+Сборка одного файла через PyInstaller (нужен `pip install pyinstaller`, ставится скриптом
+автоматически):
+
+```bat
+scripts\build_client_exe.bat
+```
+
+Результат — `dist\RiskLiteClient.exe` (~12 МБ): Python и tkinter внутри, на другом компьютере
+устанавливать Python не нужно. Параметры те же, что у `main.py`:
+
+```bat
+dist\RiskLiteClient.exe --host 192.168.0.10 --port 5555 --nick Анна
+```
+
+Без аргументов клиент подключается к `127.0.0.1:5555`. Окно без консоли, поэтому `--console`
+в exe не используется — для консольного режима запускайте `main.py`. Сборка кладёт рабочие
+файлы в `build\pyinstaller`, готовый exe — в `dist\`.
+
 Лобби: `rooms`, `create <имя> <2..4> [сек]`, `join <id>`, `ready [on|off]`,
 `start`, `leave`, `status`.
 Игра: `A <от> <куда> <сила>`, `S <от> <куда>`, `H <территория>`, `done`,

@@ -1,6 +1,8 @@
 # Builds
 build/
 out/
+dist/
+RiskLiteClient.exe
 cmake-build-*/
 CMakeCache.txt
 CMakeFiles/
@@ -26,3 +28,6 @@ client-python/.venv/
 # OS
 Thumbs.db
 .DS_Store
+
+# Local tool settings
+.gigatool/
